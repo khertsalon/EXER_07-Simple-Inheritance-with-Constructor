@@ -1,0 +1,8 @@
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\bin\Debug\Salon_InheritanceWithConstructor.exe.config
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\bin\Debug\Salon_InheritanceWithConstructor.exe
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\bin\Debug\Salon_InheritanceWithConstructor.pdb
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\obj\Debug\Salon_InheritanceWithConstructor.csproj.AssemblyReference.cache
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\obj\Debug\Salon_InheritanceWithConstructor.csproj.CoreCompileInputs.cache
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\obj\Debug\Salon_InheritanceWithConstructor.exe
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\obj\Debug\Salon_InheritanceWithConstructor.pdb
+C:\Users\HJC\Desktop\EXER_07 Simple Inheritance with Constructor\Salon_InheritanceWithConstructor\Salon_InheritanceWithConstructor\obj\Debug\Salon_InheritanceWithConstructor.exe.config
